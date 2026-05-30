@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": "main-stage-state",
+  "method": "tools/call",
+  "params": {
+    "name": "get_channel_stream",
+    "arguments": {
+      "channelSlug": "main",
+      "limit": 10
+    }
+  }
+}

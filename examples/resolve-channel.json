@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": "resolve-pp0",
+  "method": "tools/call",
+  "params": {
+    "name": "resolve_channel",
+    "arguments": {
+      "channel": "PP0"
+    }
+  }
+}
